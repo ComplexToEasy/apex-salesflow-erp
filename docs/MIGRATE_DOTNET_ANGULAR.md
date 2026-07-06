@@ -91,7 +91,7 @@ ApexSalesFlow.Api/
 │       ├── OrderResponseDto.cs
 │       ├── StockAdjustDto.cs
 │       └── DashboardSummaryDto.cs
-├── Data/
+├── Data/ 
 │   └── AppDbContext.cs            # EF Core DbContext for Oracle
 ├── Controllers/
 │   ├── AuthController.cs
